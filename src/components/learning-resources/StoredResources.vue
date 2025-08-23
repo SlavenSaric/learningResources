@@ -3,6 +3,7 @@
     <LearningResource
       v-for="res in resources"
       :key="res.id"
+      :id="res.id"
       :title="res.title"
       :description="res.description"
       :link="res.link"
@@ -15,7 +16,7 @@
 import LearningResource from './LearningResource.vue';
 
 export default {
-    props: ['resources'],
+    inject: ['resources'],
     components: {
         LearningResource
     }

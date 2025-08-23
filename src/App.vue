@@ -1,35 +1,18 @@
 <template>
-  <StoredResources :resources="storedResources"></StoredResources>
+  <TheHeader title="Remember Me"></TheHeader>
+  <the-resources></the-resources>
 </template>
 
 <script>
-import StoredResources from './components/learning-resources/StoredResources.vue';
+import TheHeader from './components/layouts/TheHeader.vue';
+import TheResources from './components/learning-resources/TheResources.vue';
 
 export default {
-  components: {
-    StoredResources
+  components: {    
+    TheHeader,
+    TheResources
   },
-  data() {
-    return {
-      storedResources: [
-        {
-          id: 'official-guide',
-          title: 'Official Guide',
-          description: 'The Official VueJS Documention',
-          link: 'https://vuejs.org',
-        },
-        {
-          id: 'google',
-          title: 'Google',
-          description: 'Learn to google',
-          link: 'https://google.com',
-        },
-      ],
-    };
-  },
-  mounted() {
-    console.log('hey');
-  },
+  
 };
 </script>
 
